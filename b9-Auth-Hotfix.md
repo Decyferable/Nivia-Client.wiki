@@ -7,3 +7,6 @@ When Soir left, the client's authentication was broken. Obsoleet went back and f
 5. Install client in the standard manner
 
 If you're still experiencing crashes, please check the [common problems & solutions](https://github.com/Decyferable/Pandora-Client/wiki/Common-Problems-&-Solutions)
+
+## Kill Aura Spam
+Yes, kill aura tick info spams the chat. This will be removed in the official b10 release. Everyone is aware. No need to tell us time after time.
