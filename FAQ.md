@@ -10,8 +10,8 @@
 
 ### How do I use the tab menu?
 * Move with arrow keys
-* Active a mod with the enter key
-* Open settings with the right arrow key (assuming it has settings)
+* Active a mod with the right arrow key
+* Open settings with the enter key (assuming it has settings)
 
 ### How can I get the member role in the Discord?
 You need to message one of the admins with your PayPal receipt for the Pandora purchase. Once they verify it, then you'll be given the role.
